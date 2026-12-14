@@ -1,2 +1,3 @@
 a bit of git (practice)
 I am reminding myself how to use Git basics
+\nGoal: use Git with confidence
